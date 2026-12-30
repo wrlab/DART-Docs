@@ -1,22 +1,21 @@
 # Installation
 
-This page describes installation for the compute node (server + viewer).
+This page provides installation instructions for the publicly available DART software components.
 
-=== "Docker (recommended)"
-    ```bash
-    git clone https://github.com/wrlab/DART.git
-    cd <YOUR_REPO>
-    docker compose up --build
-    ```
+## Drone Controller (iPad)
 
-=== "Native"
-    ```bash
-    git clone https://github.com/wrlab/DART.git
-    cd DART
-    python -m venv .venv
-    source .venv/bin/activate
-    pip install -r requirements.txt
-    ```
+The Drone Controller application provides UAV flight control and telemetry streaming.
 
-!!! note "Replace template commands"
-    Update this page with your actual scripts and required versions once finalized.
+For system requirements, installation, and configuration, refer to the [Drone Controller repository](https://github.com/wrlab/DART-Drone-Controller).
+
+## Drone Scanner (iPhone)
+
+The Drone Scanner application provides ARKit-based 3D sensing and data streaming.
+
+For system requirements, installation, and configuration, refer to the [Drone Scanner repository](https://github.com/wrlab/DART-Drone-Scanner-Web).
+
+## Compute Node
+
+The compute node, including the mapping and planning backend and remote monitoring server, is not included in the current public release.
+
+A complete end-to-end deployment requires these additional components.
