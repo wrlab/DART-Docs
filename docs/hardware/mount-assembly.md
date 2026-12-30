@@ -29,7 +29,10 @@ Download the mount model and print it before assembly (see [Printing](printing.m
 | File | Format | Size | Use |
 |------|--------|------|-----|
 | [drone_mount.stp](../assets/cad/drone_mount.stp){ download } | STEP (AP214) | 2.4 MB | Open in Fusion 360, SolidWorks, FreeCAD, Onshape to edit or export STL |
+The CAD file is licensed under the
+[Creative Commons Attribution 4.0 International (CC BY 4.0) License](https://creativecommons.org/licenses/by/4.0/).
 
+[Download license file](../assets/cad/LICENSE-CAD.txt){ download }
 !!! tip
     Most slicers cannot open STEP directly. Export to STL/3MF from your CAD tool first.
 

@@ -6,6 +6,8 @@ This page covers print settings and practical tips for mount parts.
     Download the mount model: [drone_mount.stp](../assets/cad/drone_mount.stp){ download } (STEP, 2.4 MB).
     See [Mount Assembly → CAD files](mount-assembly.md#cad-files) for details.
 
+    License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([License file](../assets/cad/LICENSE-CAD.txt)).
+
 ---
 
 ## Material
