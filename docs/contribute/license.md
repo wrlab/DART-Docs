@@ -1,16 +1,13 @@
 # License
 
-Decide and document your licenses clearly.
+## Software
 
-Common pattern:
+- [DART Drone Controller](https://github.com/wrlab/DART-Drone-Controller): MIT License
+- [DART Drone Scanner Web](https://github.com/wrlab/DART-Drone-Scanner-Web): MIT License
 
-- **Software**: MIT / Apache-2.0
-- **Hardware designs (STL/CAD)**: CERN-OHL / CC-BY
+## Hardware
 
----
+The DART mount CAD file is licensed under the
+[Creative Commons Attribution 4.0 International (CC BY 4.0) License](https://creativecommons.org/licenses/by/4.0/).
 
-## What to do now
-
-1. Choose licenses for software and hardware assets
-2. Add `LICENSE` files to the repository
-3. State licensing on this page
+See the [CAD license file](../assets/cad/LICENSE-CAD.txt) for details.
