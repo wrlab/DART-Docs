@@ -5,8 +5,8 @@ site_author: KIST DART Team
 # Keep directory-style URLs like /hardware/ like Voron/PX4 docs
 use_directory_urls: true
 
-repo_url: https://github.com/<YOUR_ORG>/<YOUR_REPO>
-repo_name: <YOUR_ORG>/<YOUR_REPO>
+repo_url: https://github.com/wrlab/DART-Docs
+repo_name: wrlab/DART-Docs
 edit_uri: edit/main/docs/
 
 theme:
